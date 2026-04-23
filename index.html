@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connex</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!------------ NAVAGATION BAR -------------->
+<nav class="navbar navbar-expand-lg bg-body-secondary">
+  <div class="container-fluid">
+    <a class="navbar-brand ms-3 fs-1" id="title" href="#">Connex</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item ms-3">
+          <a class="nav-link fw-medium" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item ms-3">
+          <a class="nav-link active fw-medium" href="#">Notifications</a>
+        </li>
+        <li class="nav-item ms-3">
+          <a class="nav-link fw-medium" href="#">Post</a>
+        </li>
+      </ul>
+     <ul class="navbar-nav me-5 mb-2 mb-lg-0">
+      
+        <li class="nav-item ms-3">
+          <img class="profile-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShB3buhGIaJ_Sok3TEZRwxaS8fzIp-K0n-XA&s">
+        </li>
+        <li class="nav-item dropdown me-3">
+          <a class="nav-link dropdown-toggle  fw-medium ms-2" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Hey, Sonny
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Edit profile</a></li>
+            <li><a class="dropdown-item" href="#">Settings</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Log Out</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!---------- LEFT MAIN SECTION --------------->
+
+<div class="row">
+  
+  <div class="col-md-3 bg-light">
+    <div class="card rounded-4 shadow" style="width: 18rem;" id="connex-card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShB3buhGIaJ_Sok3TEZRwxaS8fzIp-K0n-XA&s" class="card-img-top mt-5" id="connex-imgs">
+  <div class="card-body">
+    <h4 class="display-1 text-center mb-lg-0 fw-bold">500</h4>
+    <h5 class="card-title text-center fw-medium fs-2 mb-3 bg-light">Connexions</h5>
+    <a href="#" class="btn btn-primary mb-3" id="connex-btn">View Connex</a>
+  </div>
+</div>
+    
+  </div>
+<div class="col-md-5 min-vh-100 bg-white">
+  <hr class="ms-5 me-5">
+  <h2 class="text-center">Friend requests</h2>
+  <div class="card col-10 col-md-8 rounded-4 shadow mx-auto mt-4">
+    <div class="card-body mx-auto">
+    <img src="https://imgs.search.brave.com/kf9PiZOV8q-6eJKG08dKbY-hVfq1m-rR7qxy8cufIos/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkLzI4NjI1N2E4/MzdiOTRhY2U5ZDc1/MGUzM2M0ZjM5NzAw/P3dpZHRoPTIyNCZo/ZWlnaHQ9MjI0JmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" class="friend-image">
+    <span class="card-title ms-2">Jamie Foy</span>
+    <hr>
+    <img src="https://imgs.search.brave.com/6HQQlDc_pHCScZfgAKuGrI3oxC2Bh5BtYtiuXwtMOYk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkL2FlODQxNzhm/NGJmOTRkZmQ4ZmE4/MWE2MzE1YWE4ODMw/P3dpZHRoPTIyNCZo/ZWlnaHQ9MjI0JmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" class="mutual-image">
+    <span class="card-text mt-2"><strong id="name">Frankie Spears</strong> and 2 other mutual friends</span><br>
+    <button class="bg-primary text-white mt-3 px-4 rounded-2 border-0 ms-4">Accept</button>
+    <button class="bg-grey text-dark ms-2 px-4 rounded-2 border-0">Deny</button>
+  </div>
+  </div>
+  
+  <div class="card col-10 col-md-8 rounded-4 shadow mx-auto mt-5">
+    <div class="card-body mx-auto">
+    <img src="https://imgs.search.brave.com/iJLIgJNkGtsbbwCj0Sycm9kCMxnZCKXgQAtwN4rFDyQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkL2M0ZTQxYjRl/ODg3NzQzYzE5ZThm/NDAzNWU4NzRkMjhj/P3dpZHRoPTIyNCZo/ZWlnaHQ9MjI0JmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" class="friend-image">
+    <span class="card-title ms-2">Maurio McCoy</span>
+    <hr>
+    <img src="https://imgs.search.brave.com/vW01I1Yrpp2UUNq-aVhXykXNjfQz6Esf9_DyMa5rnTc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkLzA0YjMwNmZj/MWE1OTRjY2VhM2Nk/NzExYTZiMDQyNWNl/P3dpZHRoPTIyNCZo/ZWlnaHQ9MjI0JmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" class="mutual-image">
+    <span class="card-text mt-2"><strong id="name">Tom Asta</strong> and 1 other mutual friends</span><br>
+    <button class="bg-primary text-white mt-3 px-4 rounded-2 border-0 ms-4">Accept</button>
+    <button class="bg-grey text-dark ms-2 px-4 rounded-2 border-0">Deny</button>
+  </div>
+  </div>
+
+  <div class="card col-10 col-md-8 rounded-4 shadow mx-auto mt-5">
+    <div class="card-body mx-auto">
+    <img src="https://imgs.search.brave.com/Gj6UlQMOF7BJHFdu7xhD0u6uwukjHuhuYTZ_VGuz-BM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkL2Q2ZTMxMzll/OTVlMTQ0ZmZiODQ3/MzVhNjk0OWY5MTY2/P3dpZHRoPTIyNCZo/ZWlnaHQ9MjI0JmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" class="friend-image">
+    <span class="card-title ms-2">Ishod Wair</span>
+    <hr>
+    <img src="https://imgs.search.brave.com/MbJsAQaLL0Wh6gmOP7ne2w6vT7Y4JLap_LCNV-DBbI4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkLzc1ODYyMGUx/YmFmMDQwNjdiYzk2/ZTU0M2Q2NmEwNDRj/P3dpZHRoPTQyMiZo/ZWlnaHQ9NDIyJmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" class="mutual-image">
+    <span class="card-text mt-2"><strong id="name">Eric Koston</strong> and 4 other mutual friends</span><br>
+    <button class="bg-primary text-white mt-3 px-4 rounded-2 border-0 ms-4">Accept</button>
+    <button class="bg-grey text-dark ms-2 px-4 rounded-2 border-0">Deny</button>
+  </div>
+  </div>
+  </div>
+ 
+  <div class="col-md-4 bg-light">
+    <hr class="mx-5">
+   <h2 class="text-center">People you may know</h2>
+   <div class="card col-8 col-md-8 rounded-4 shadow mx-auto mt-4">
+    <div class="card-body mx-auto">
+    <img src="https://imgs.search.brave.com/6va9D7Q0Sl0938k1pZDVNvoWC-7QRZfVoLP6uJusy7s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTMy/MjI3NTQxMC9waG90/by9wcm9maWxlLW9m/LXlvdW5nLW1hbi5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/U3NidmR5ODFaLVNa/ZlB2VXl4UzNzaXhx/cGRZSWxCN2JOUXBy/R2FTUlNEYz0" class="friend-image">
+     <span class="card-title ms-2">Darius Brown</span>
+    <hr>
+    <img src="https://imgs.search.brave.com/OND6q0kW2LEcwI8fev1cyAUrQflnEs3I95joFr-OjvI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9wcm9mZXNzaW9u/YWwtbGlua2VkaW4t/cHJvZmlsZS1waG90/by15b3VuZy1tYW4t/c3VpdC10aWUtc21p/bGluZy1jb25maWRl/bnRseV8xMTQxMzIz/LTE1MTcuanBnP3Nl/bXQ9YWlzX2h5YnJp/ZCZ3PTc0MCZxPTgw" class="mutual-image">
+    <span class="card-text mt-2"><strong id="name">Julian Brown</strong> and 1 other mutual friend</span><br>
+    <button class="bg-primary text-white mt-3  rounded-2 border-0 ms-4">Add Friend</button>
+    <button class="bg-danger text-white rounded-2 border-0 ms-4">Remove</button>
+  </div>
+  </div>
+
+<div class="card border-0 col col-md-8 mx-auto mt-3 bg-light">
+  <div class="card-body mx-auto bg-light">
+    <img src="https://imgs.search.brave.com/1lqDuBNWTmQg-YJW5lqADy3f-9HKnLS8tiYaOudUPeU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2IxLzIy/LzY0L2IxMjI2NGYz/ODNlZjFjODFiZDE2/MTVlYjE4NjE0NmZm/LmpwZw" id="other-friend">
+    <span class="card-title ms-1">Dienza Slater</span><br>
+    <a href="#" class="btn btn-primary mt-3 ms-1">Add friend</a>
+    <a href="#" class="btn btn-danger ms-2 mt-3">Remove</a>
+  </div>
+</div>
+ <hr class="col-8 col-lg-8 mx-auto">
+
+<div class="card border-0 col col-md-8 mx-auto bg-light">
+  <div class="card-body mx-auto">
+    <img src="https://imgs.search.brave.com/lYaxwe8ruB8IdqmPoROfr7c58Zz0xEMTfRDbNHoIcFE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzLzA4Y2Nm/NmExNGFlZjRmYjRi/MzZiZWJiZmU1MzA3/MzdkL2ExNzViMjhl/ZmQyMDQ1ZWU4ZDc5/N2JjMWFmOWVlZThl/P3dpZHRoPTQyMiZo/ZWlnaHQ9NDIyJmZv/cm1hdD13ZWJwJmZp/dD1jb3Zlcg" id="other-friend" class="ms-3">
+    <span class="card-title ms-1">Drew Reynolds</span><br>
+    <a href="#" class="btn btn-primary mt-3 ms-4">Add friend</a>
+    <a href="#" class="btn btn-danger ms-2 mt-3">Remove</a>
+  </div>
+</div>
+ <hr class="col-8 col-md-8 mx-auto">
+
+<div class="card border-0 bg-light mb-5">
+  <div class="card-body mx-auto mb-5">
+    <img src="https://imgs.search.brave.com/4YL9obw9K-Zz72TPYharIF0ozMoT9zK1SaLYLBMYD9s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/b3JiaXRtZWRpYS5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjMvMDYvQW5keS1Q/cm9maWxlLTYwMC5w/bmc" id="other-friend">
+    <span class="card-title ms-2">Chris Chan</span><br>
+    <a href="#" class="btn btn-primary mt-3">Add friend</a>
+    <a href="#" class="btn btn-danger ms-2 mt-3">Remove</a>
+  </div>
+  </div>
+</div>
+</div>
+ </div>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>

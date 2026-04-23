@@ -1,0 +1,59 @@
+nav {
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    font-family: "Lato", sans-serif; 
+    font-weight: 400;
+    font-style: normal;
+}
+
+.profile-image {
+    width: 50px;
+    border-radius:50%;
+}
+
+#connex-card {
+  margin-left: 90px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+#connex-imgs {
+    width: 150px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+#connex-btn {
+    margin-left: 58px;
+    font-size: 20px;
+}
+
+.friend-image {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.mutual-image {
+    width: 20px;
+    border-radius: 50%;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 12px;
+}
+
+#name {
+    font-size: 14px;
+}
+
+#other-friend {
+    width: 70px;
+    border-radius: 50%;
+}
